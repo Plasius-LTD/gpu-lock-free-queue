@@ -8,6 +8,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [0.3.6] - 2026-12-02
+
 - Strengthen tokenless publication with a pinned npm client, an immediate current-main check and isolated OIDC publishing configuration.
 - Resolve the existing development process launcher to compatible patched versions and verify batch-argument boundaries.
 
@@ -369,6 +371,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.3.2]: https://github.com/Plasius-LTD/gpu-lock-free-queue/releases/tag/v0.3.2
 [0.3.3]: https://github.com/Plasius-LTD/gpu-lock-free-queue/releases/tag/v0.3.3
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-lock-free-queue/compare/v0.3.5...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-lock-free-queue/compare/v0.3.6...HEAD
 [0.3.4]: https://github.com/Plasius-LTD/gpu-lock-free-queue/releases/tag/v0.3.4
 [0.3.5]: https://github.com/Plasius-LTD/gpu-lock-free-queue/releases/tag/v0.3.5
+[0.3.6]: https://github.com/Plasius-LTD/gpu-lock-free-queue/releases/tag/v0.3.6
